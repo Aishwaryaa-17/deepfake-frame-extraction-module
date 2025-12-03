@@ -3,6 +3,9 @@
 This repository contains my contribution to a Deepfake Detection group project.  
 My role focuses on **Frame Extraction & Data Handling**.
 
+**Dataset is not included due to large size.
+Place your dataset inside /dataset folder before running the project.**
+
 ---
 
 ## 📌 What This Module Does
